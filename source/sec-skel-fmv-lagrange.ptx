@@ -296,31 +296,39 @@ and what the gray level lines do instead.)
 <title>True or False</title>
 <statement correct="yes">
 <p>
-At each of the two extrema found in
-<xref ref="ex-skel-lagrange-hyperbola"/>, the level curve of
-<m>f(x,y) = x + y</m> through that point is tangent to the constraint
-curve <m>xy = 1</m>.
+Suppose that <m>f</m> has a local maximum or a local minimum at a point
+<m>P</m> of the constraint curve <m>g(x,y) = 0</m>, as it does at
+<m>(1,1)</m> and <m>(-1,-1)</m> in
+<xref ref="ex-skel-lagrange-hyperbola"/>, and that
+<m>\nabla f \neq \mathbf 0</m> at <m>P</m>. Then the level curve of
+<m>f</m> through <m>P</m> cannot cross the constraint curve at
+<m>P</m>.
 </p>
 </statement>
 </exercise>
 
 <p>
 Justify your answer.
-(Compare the slope of the level line with the slope of the hyperbola at
-each of the two points.)
+(Let <m>c = f(P)</m>, and say where <m>f \gt c</m> and where
+<m>f \lt c</m> near the level curve. Then suppose the constraint curve
+crossed the level curve at <m>P</m>, and follow <m>f</m> along the
+constraint curve through <m>P</m>. Conclude what the two curves must do
+to each other at <m>P</m>.)
 </p>
 
 <sidebyside width="97%">
 <image>
 <latex-image>
 \begin{tikzpicture}
-\draw[rounded corners=8pt, draw=gray!55, thick] (0,0) rectangle (15,7);
-\draw[gray!35] (0,3.5) -- (15,3.5);
-\node[anchor=north west, font=\small\itshape] at (0.35,6.7) {the two slopes at $(1,1)$:};
-\node[anchor=north west, font=\small\itshape] at (0.35,3.2) {the two slopes at $(-1,-1)$:};
+\draw[rounded corners=8pt, draw=gray!55, thick] (0,0) rectangle (15,11);
+\draw[gray!35] (0,8) -- (15,8);
+\draw[gray!35] (0,3.6) -- (15,3.6);
+\node[anchor=north west, font=\small\itshape] at (0.35,10.7) {the two sides of the level curve $f = c$:};
+\node[anchor=north west, font=\small\itshape] at (0.35,7.7) {if the constraint curve crossed it at $P$:};
+\node[anchor=north west, font=\small\itshape] at (0.35,3.3) {so, at a constrained extremum, the two curves:};
 \end{tikzpicture}
 </latex-image>
-<shortdescription>Blank box in two rows for justifying the true or false statement: the slope of the level line and the slope of the hyperbola at the point one comma one, and the same two slopes at the point negative one comma negative one.</shortdescription>
+<shortdescription>Blank box in three rows for justifying the true or false statement: where the function is larger and smaller on the two sides of its level curve, what would follow along the constraint curve if the two curves crossed, and what the two curves must therefore do at a constrained extremum.</shortdescription>
 </image>
 </sidebyside>
 
