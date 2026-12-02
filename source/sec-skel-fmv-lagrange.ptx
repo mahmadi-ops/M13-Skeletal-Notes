@@ -252,7 +252,7 @@ positive when they point the same way.
        width="100%" aspect="16:9"/>
 </figure>
 
-<p>
+<p component="hidden">
 <xref ref="fig-skel-lagrange-level-curves"/> puts
 <xref ref="eq-skel-lagrange-collinear"/> in a picture, by superposing the
 constraint curve <m>g(x,y) = 0</m> onto the family of level curves of
@@ -260,7 +260,7 @@ constraint curve <m>g(x,y) = 0</m> onto the family of level curves of
 <m>c_1 \lt c^* \lt c_3 \lt c_4 \lt c_5</m>.
 </p>
 
-<figure xml:id="fig-skel-lagrange-level-curves">
+<figure xml:id="fig-skel-lagrange-level-curves" component="hidden">
 <caption>
 The constraint curve <m>g(x,y)=0</m> superposed on the family of level
 curves of <m>f</m>, with <m>c_1 \lt c^* \lt c_3 \lt c_4 \lt c_5</m>. At
@@ -348,7 +348,7 @@ collinearity that matters.
 </image>
 </figure>
 
-<p>
+<p component="hidden">
 Read the figure by imagining a point moving along the constraint curve
 from <m>(x_1,y_1)</m> to <m>(x_2,y_2)</m>.
 (At each stage compare the direction of travel with <m>\nabla f</m>: the
@@ -358,7 +358,7 @@ perpendicular to both gradients, and what that makes the level curve
 <m>f = c^*</m> and the constraint curve do to each other at that point.)
 </p>
 
-<sidebyside width="97%">
+<sidebyside width="97%" component="hidden">
 <image>
 <latex-image>
 \begin{tikzpicture}
@@ -378,7 +378,8 @@ perpendicular to both gradients, and what that makes the level curve
 
 <figure xml:id="fig-skel-lagrange-collinear-video">
 <caption>
-<xref ref="fig-skel-lagrange-level-curves"/>, set moving. A point travels
+The constraint curve <m>g(x,y) = 0</m> among the level curves of
+<m>f</m>. A point travels
 along the constraint curve from <m>(x_1,y_1)</m> to <m>(x_2,y_2)</m>
 carrying the unit tangent <m>\hat{T}</m> (blue) and <m>\nabla f</m>
 (red); the shaded band on <m>\hat{T}</m> is the component of
