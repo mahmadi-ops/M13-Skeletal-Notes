@@ -176,6 +176,22 @@ convention). Repo-specific facts:
   book's ids; the same file, with the completed-notes ids, is in
   MATH13-Instructor. It is live, the desk script toggles it by the key
   `exam-3`, and the desk panel does not list it.
+- `final-review-session.ptx` (page
+  `sec-exercises-final-review-session.html`, the last section of the
+  book, after Review Problems #4) embeds the instructor's final exam review
+  deck, `assets/final-review-slides.html`, in an iframe: twelve problems
+  with solutions in numerical order, a menu of the problems on the first
+  slide, no timers and no split into sessions, and a Save as PDF button
+  that prints every slide, one to a page. It was added **unposted** (Dec 2026) at the
+  instructor's request: its include is wrapped UNPOSTED in
+  `exercises.ptx`, and `desk_action.py post-notes final-review-session`
+  posts it; the desk panel does not list it. While it is unposted the
+  deck file is still copied to the site's `external/` directory, so it
+  is reachable by its direct address, though nothing links to it. The same section and deck
+  are in MATH13-Skeletal-Instructor and MATH13-Instructor (live there);
+  keep the three copies identical apart from the book address in its
+  print paragraph. The deck is one self-contained file built outside
+  these repositories, so replace the whole file rather than editing it.
 - Postings are tracked only on the desk panel — the syllabus's
   posted-materials table was removed at the instructor's request, so no
   posting action touches the syllabus repo. Page filenames come from

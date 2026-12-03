@@ -80,6 +80,11 @@ posted the same way.
 <!-- The rest of the extreme values and Lagrange multipliers problems. -->
 <xi:include href="review-problems-4.ptx"/>
 
+<!-- ================= Final Exam Review ================= -->
+<!-- The slides of the in-class review: twelve problems with solutions, chosen from a menu. -->
+<!-- Added unposted at the instructor's request; scripts/desk_action.py post-notes final-review-session posts it. -->
+<!-- UNPOSTED <xi:include href="final-review-session.ptx"/> UNPOSTED -->
+
 <conclusion>
 <assemblage xml:id="skel-assemblage-tutor-guide">
 <title>Using the AI Tutor</title>
