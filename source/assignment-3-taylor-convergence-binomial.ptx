@@ -39,6 +39,7 @@ For approximately what values of <m>x</m> can we replace
 no greater than <m>4 \times 10^{-3}</m>?
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 Here <m>a = 0</m>, and the cubic <m>x - \dfrac{x^3}{3!}</m> is
@@ -137,6 +138,7 @@ at most <m>4\times 10^{-3}</m>.
 </image>
 </figure>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="rev-ser-7">
@@ -147,6 +149,7 @@ approximating <m>f(x) = e^x</m> by <m>T_2(x) = 1 + x + \dfrac{x^2}{2}</m> on the
 interval <m>\left[-\dfrac56, \dfrac56\right]</m>.
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 From the remainder theorem, we know that
@@ -226,6 +229,7 @@ lines.
 </image>
 </figure>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="rev-ser-8">
@@ -248,6 +252,7 @@ Estimate the maximum error when approximating
 </ol>
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 <ol marker="A.">
@@ -348,6 +353,7 @@ graphs are nearly identical.
 </image>
 </figure>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="m1-4">
@@ -361,6 +367,7 @@ Let
 Find the exact value of <m>\displaystyle\int_0^{1/13} f(x)\,dx</m>.
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 First we identify <m>f</m>. Its general term is <m>(n+1)x^n</m>, so
@@ -394,6 +401,7 @@ Now we integrate. An antiderivative of <m>(1-x)^{-2}</m> is
 </md>
 </p>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="exer-integral-cos-over-x">
@@ -403,6 +411,7 @@ Evaluate <m>\displaystyle\int \frac{\cos x - 1}{x}\,dx</m> as an infinite
 series. Give the first three nonzero terms.
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 The integrand has no elementary antiderivative, so expand it as a series
@@ -429,6 +438,7 @@ Integrating term by term,
 </md>
 </p>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="exer-series-limit-cos2x">
@@ -440,6 +450,7 @@ Use Taylor series to evaluate
 </md>
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 The quotient has the indeterminate form <m>\frac00</m>. Replace the
@@ -476,6 +487,7 @@ Each remaining series is continuous at <m>0</m> with a nonzero value
 there, so only the two leading coefficients matter.
 </p>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="exer-integral-sin-ln">
@@ -492,6 +504,7 @@ So the integrand is bounded and the integral exists. Its antiderivative is
 not elementary.)
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <hint>
 <p>
 Two facts from Calculus II, both proved by integration by parts<fn>For
@@ -518,6 +531,8 @@ expand <m>\dfrac{\sin(\ln t)}{\ln t}</m> as a series in <m>\ln t</m> and
 integrate term by term with <m>J_k</m>.
 </p>
 </hint>
+END SOLUTION-LOCKED -->
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 <em>Solution 1 (substitution).</em> Let <m>t = e^{-x}</m>, so
@@ -570,6 +585,7 @@ so the partial sums converge to the integral, and the integral equals
 <m>\pi/4</m>.
 </p>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="exer-dipole-field" component="binomial">
@@ -647,6 +663,7 @@ be examined.
     </statement>
     <!-- Dipole axial field: E = k(q/r^2 - q/(r+d)^2). Natural units k=q=d=1.
              Leading Taylor term for d << r is 2qd/(4 pi eps0 r^3), proportional to d/r^3. -->
+    <!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
     <solution>
         <p>To approximate the electric field <m>E</m> at point <m>P</m> 
            for <m>d \ll r</m>, we can use the Taylor series expansion for 
@@ -730,6 +747,7 @@ which shows that the leading term is proportional to <m>d/r^3</m>.</p>
   </image>
 </figure>
     </solution>   
+    END SOLUTION-LOCKED -->
     
 </exercise>
 
@@ -746,6 +764,7 @@ Use a <term>binomial series</term> to represent the function
 sigma notation.
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 We start from the binomial series with <m>m = -1</m>:
@@ -777,6 +796,7 @@ f(x) = 2x\,\frac{1}{1-x}
 </md>
 </p>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="exer-binomial-maclaurin" component="binomial">
@@ -804,6 +824,7 @@ the Maclaurin series for
 </ol>
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 <ol marker="A.">
@@ -852,6 +873,7 @@ Here <m>m = \frac17</m>, so
 </ol>
 </p>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="exer-binomial-cube-root" component="binomial">
@@ -866,6 +888,7 @@ Expand the quantity <m>\sqrt[3]{P+t}</m> about <m>0</m> in powers of
 <m>\dfrac{t}{P}</m>. Give four nonzero terms.
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 The binomial series expands <m>(1+x)^m</m>, so first factor <m>P</m> out
@@ -895,6 +918,7 @@ Now apply the binomial series with <m>m = \frac13</m> and
 </md>
 </p>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 <exercise xml:id="m1-6" component="binomial">
@@ -928,6 +952,7 @@ term? When is it reasonable?
 </ol>
 </p>
 </statement>
+<!-- SOLUTION-LOCKED assignment="3" due="2026-10-07"
 <solution>
 <p>
 <term>(a)</term> The point of the problem is to get the expression into
@@ -976,6 +1001,7 @@ object stays close to the surface: the first term we discard is
 only about <m>0.3\%</m>.
 </p>
 </solution>
+END SOLUTION-LOCKED -->
 </exercise>
 
 </worksheet>
