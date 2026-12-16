@@ -138,4 +138,18 @@ if [ "$PAGES" -lt "$MIN_PAGES" ]; then
     exit 1
 fi
 
+# One PDF per section, cut from the book PDF at the page breaks that start
+# every section (project.ptx), and pdfs.json, which custom.js reads to put
+# the "Book PDF" button on every page and a "Section PDF" button on each
+# section's pages (the buttons of the MATH 53 notes).  This only runs once
+# the book PDF has passed the checks above, and it never fails the build: a
+# section it cannot cut simply gets no button, and if the script itself
+# fails, pdfs.json still lists the book PDF.
+python3 scripts/split_section_pdfs.py "output/web/$PDF" output/web \
+    --title "MATH 13 Skeletal Notes" --new-pages --skip sec-exercises- || {
+    echo "WARNING: scripts/split_section_pdfs.py failed; no section PDFs this time" >&2
+    printf '{"book": {"pdf": "%s", "title": "%s"}, "sections": {}}\n' \
+        "$PDF" "MATH 13 Skeletal Notes" > output/web/pdfs.json
+}
+
 echo "Site ready in output/web (PDF: $PAGES pages, floor $MIN_PAGES, $(du -h "output/web/$PDF" | cut -f1))"

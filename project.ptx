@@ -14,9 +14,18 @@
             publication="publication-runestone.ptx" />
     <!-- output-filename is what the "PDF" button in the navbar links to;
          scripts/build-site.sh copies it next to the web pages. -->
+    <!-- latex.preamble.late starts every section on a new page, except the
+         first section of a chapter, which stays under the chapter heading.
+         scripts/split_section_pdfs.py cuts the book PDF at those page
+         breaks into one PDF per section.  The latex target carries the same
+         setting so that it matches the PDF. -->
     <target name="print" format="pdf" publication="publication-print.ptx"
-            output-filename="math13-skeletal-notes.pdf" />
-    <target name="latex" format="latex" publication="publication-print.ptx" />
+            output-filename="math13-skeletal-notes.pdf">
+      <stringparams latex.preamble.late="\AddToHook{env/sectionptx/before}{\ifnum\value{section}&gt;0 \clearpage\fi}" />
+    </target>
+    <target name="latex" format="latex" publication="publication-print.ptx">
+      <stringparams latex.preamble.late="\AddToHook{env/sectionptx/before}{\ifnum\value{section}&gt;0 \clearpage\fi}" />
+    </target>
   </targets>
 </project>
 
