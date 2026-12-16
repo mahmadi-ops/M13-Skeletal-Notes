@@ -1,0 +1,687 @@
+{
+ "book": {
+  "pages": 418,
+  "pdf": "math13-skeletal-notes.pdf",
+  "title": "MATH 13 Skeletal Notes"
+ },
+ "sections": {
+  "sec-skel-fmv-chain-rule.html": {
+   "number": "4.4",
+   "pages": 17,
+   "pdf": "section-pdfs/sec-skel-fmv-chain-rule.pdf",
+   "title": "The Chain Rule"
+  },
+  "sec-skel-fmv-directional-derivatives.html": {
+   "number": "4.5",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-fmv-directional-derivatives.pdf",
+   "title": "Directional Derivatives and Gradient Vectors"
+  },
+  "sec-skel-fmv-extreme-values.html": {
+   "number": "4.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-extreme-values.pdf",
+   "title": "Extreme Values and Saddle Points"
+  },
+  "sec-skel-fmv-functions.html": {
+   "number": "4.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-fmv-functions.pdf",
+   "title": "Functions of Several Variables"
+  },
+  "sec-skel-fmv-lagrange.html": {
+   "number": "4.8",
+   "pages": 28,
+   "pdf": "section-pdfs/sec-skel-fmv-lagrange.pdf",
+   "title": "Lagrange Multipliers"
+  },
+  "sec-skel-fmv-limits.html": {
+   "number": "4.2",
+   "pages": 12,
+   "pdf": "section-pdfs/sec-skel-fmv-limits.pdf",
+   "title": "Limits and Continuity in Higher Dimensions"
+  },
+  "sec-skel-fmv-partial-derivatives.html": {
+   "number": "4.3",
+   "pages": 12,
+   "pdf": "section-pdfs/sec-skel-fmv-partial-derivatives.pdf",
+   "title": "Partial Derivatives"
+  },
+  "sec-skel-fmv-tangent-planes.html": {
+   "number": "4.6",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-tangent-planes.pdf",
+   "title": "Tangent Planes and Differentials"
+  },
+  "sec-skel-geom-3d-coordinates.html": {
+   "number": "3.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-3d-coordinates.pdf",
+   "title": "Three-Dimensional Coordinate Systems"
+  },
+  "sec-skel-geom-conics.html": {
+   "number": "3.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-geom-conics.pdf",
+   "title": "Conic Sections"
+  },
+  "sec-skel-geom-cross-product.html": {
+   "number": "3.4",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-geom-cross-product.pdf",
+   "title": "The Cross Product"
+  },
+  "sec-skel-geom-dot-product.html": {
+   "number": "3.3",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-dot-product.pdf",
+   "title": "The Dot Product"
+  },
+  "sec-skel-geom-lines-planes.html": {
+   "number": "3.6",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-lines-planes.pdf",
+   "title": "Lines and Planes in Space"
+  },
+  "sec-skel-geom-parametrization.html": {
+   "number": "3.5",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-parametrization.pdf",
+   "title": "Parametrization of Plane Curves"
+  },
+  "sec-skel-geom-quadric-surfaces.html": {
+   "number": "3.8",
+   "pages": 19,
+   "pdf": "section-pdfs/sec-skel-geom-quadric-surfaces.pdf",
+   "title": "Quadric Surfaces and Cylinders"
+  },
+  "sec-skel-geom-vectors.html": {
+   "number": "3.2",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-geom-vectors.pdf",
+   "title": "Vectors"
+  },
+  "sec-skel-hyp-definitions.html": {
+   "number": "1.1",
+   "pages": 2,
+   "pdf": "section-pdfs/sec-skel-hyp-definitions.pdf",
+   "title": "Definitions and Derivatives"
+  },
+  "sec-skel-hyp-graphs.html": {
+   "number": "1.2",
+   "pages": 2,
+   "pdf": "section-pdfs/sec-skel-hyp-graphs.pdf",
+   "title": "Graph, Domain, and Range of cosh x and sinh x"
+  },
+  "sec-skel-hyp-identities.html": {
+   "number": "1.3",
+   "pages": 3,
+   "pdf": "section-pdfs/sec-skel-hyp-identities.pdf",
+   "title": "Identities and Other Hyperbolic Functions"
+  },
+  "sec-skel-hyp-identity-list.html": {
+   "number": "1.4",
+   "pages": 3,
+   "pdf": "section-pdfs/sec-skel-hyp-identity-list.pdf",
+   "title": "Hyperbolic Identities"
+  },
+  "sec-skel-hyp-more-examples.html": {
+   "number": "1.6",
+   "pages": 3,
+   "pdf": "section-pdfs/sec-skel-hyp-more-examples.pdf",
+   "title": "Further Examples"
+  },
+  "sec-skel-hyp-real-life.html": {
+   "number": "1.5",
+   "pages": 4,
+   "pdf": "section-pdfs/sec-skel-hyp-real-life.pdf",
+   "title": "Hyperbolic Functions in Real Life"
+  },
+  "sec-skel-series-infinite.html": {
+   "number": "2.1",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-series-infinite.pdf",
+   "title": "Infinite Series"
+  },
+  "sec-skel-series-taylor-convergence.html": {
+   "number": "2.3",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-series-taylor-convergence.pdf",
+   "title": "Taylor Series and its convergence"
+  },
+  "sec-skel-series-taylor.html": {
+   "number": "2.2",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-series-taylor.pdf",
+   "title": "Taylor and Maclaurin Series"
+  },
+  "subsec-skel-3d-coordinate-system.html": {
+   "number": "3.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-3d-coordinates.pdf",
+   "title": "Three-Dimensional Coordinate Systems"
+  },
+  "subsec-skel-3d-describing-regions.html": {
+   "number": "3.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-3d-coordinates.pdf",
+   "title": "Three-Dimensional Coordinate Systems"
+  },
+  "subsec-skel-3d-distance.html": {
+   "number": "3.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-3d-coordinates.pdf",
+   "title": "Three-Dimensional Coordinate Systems"
+  },
+  "subsec-skel-3d-planes-octants.html": {
+   "number": "3.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-3d-coordinates.pdf",
+   "title": "Three-Dimensional Coordinate Systems"
+  },
+  "subsec-skel-3d-spheres.html": {
+   "number": "3.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-3d-coordinates.pdf",
+   "title": "Three-Dimensional Coordinate Systems"
+  },
+  "subsec-skel-absolute-extrema.html": {
+   "number": "4.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-extreme-values.pdf",
+   "title": "Extreme Values and Saddle Points"
+  },
+  "subsec-skel-app-loran.html": {
+   "number": "3.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-geom-conics.pdf",
+   "title": "Conic Sections"
+  },
+  "subsec-skel-app-reflector.html": {
+   "number": "3.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-geom-conics.pdf",
+   "title": "Conic Sections"
+  },
+  "subsec-skel-app-whisper.html": {
+   "number": "3.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-geom-conics.pdf",
+   "title": "Conic Sections"
+  },
+  "subsec-skel-circular-motion.html": {
+   "number": "3.4",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-geom-cross-product.pdf",
+   "title": "The Cross Product"
+  },
+  "subsec-skel-cr-applications.html": {
+   "number": "4.4",
+   "pages": 17,
+   "pdf": "section-pdfs/sec-skel-fmv-chain-rule.pdf",
+   "title": "The Chain Rule"
+  },
+  "subsec-skel-cr-one-independent.html": {
+   "number": "4.4",
+   "pages": 17,
+   "pdf": "section-pdfs/sec-skel-fmv-chain-rule.pdf",
+   "title": "The Chain Rule"
+  },
+  "subsec-skel-cr-two-independent.html": {
+   "number": "4.4",
+   "pages": 17,
+   "pdf": "section-pdfs/sec-skel-fmv-chain-rule.pdf",
+   "title": "The Chain Rule"
+  },
+  "subsec-skel-cross-components.html": {
+   "number": "3.4",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-geom-cross-product.pdf",
+   "title": "The Cross Product"
+  },
+  "subsec-skel-cross-definition.html": {
+   "number": "3.4",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-geom-cross-product.pdf",
+   "title": "The Cross Product"
+  },
+  "subsec-skel-cylinders.html": {
+   "number": "3.8",
+   "pages": 19,
+   "pdf": "section-pdfs/sec-skel-geom-quadric-surfaces.pdf",
+   "title": "Quadric Surfaces and Cylinders"
+  },
+  "subsec-skel-data-science.html": {
+   "number": "3.3",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-dot-product.pdf",
+   "title": "The Dot Product"
+  },
+  "subsec-skel-dirderiv-definition.html": {
+   "number": "4.5",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-fmv-directional-derivatives.pdf",
+   "title": "Directional Derivatives and Gradient Vectors"
+  },
+  "subsec-skel-dirderiv-properties.html": {
+   "number": "4.5",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-fmv-directional-derivatives.pdf",
+   "title": "Directional Derivatives and Gradient Vectors"
+  },
+  "subsec-skel-dirderiv-video-summary.html": {
+   "number": "4.5",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-fmv-directional-derivatives.pdf",
+   "title": "Directional Derivatives and Gradient Vectors"
+  },
+  "subsec-skel-dot-product.html": {
+   "number": "3.3",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-dot-product.pdf",
+   "title": "The Dot Product"
+  },
+  "subsec-skel-ellipse.html": {
+   "number": "3.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-geom-conics.pdf",
+   "title": "Conic Sections"
+  },
+  "subsec-skel-ellipsoid.html": {
+   "number": "3.8",
+   "pages": 19,
+   "pdf": "section-pdfs/sec-skel-geom-quadric-surfaces.pdf",
+   "title": "Quadric Surfaces and Cylinders"
+  },
+  "subsec-skel-elliptic-cone.html": {
+   "number": "3.8",
+   "pages": 19,
+   "pdf": "section-pdfs/sec-skel-geom-quadric-surfaces.pdf",
+   "title": "Quadric Surfaces and Cylinders"
+  },
+  "subsec-skel-elliptical-paraboloid.html": {
+   "number": "3.8",
+   "pages": 19,
+   "pdf": "section-pdfs/sec-skel-geom-quadric-surfaces.pdf",
+   "title": "Quadric Surfaces and Cylinders"
+  },
+  "subsec-skel-equilibrium-stability.html": {
+   "number": "4.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-extreme-values.pdf",
+   "title": "Extreme Values and Saddle Points"
+  },
+  "subsec-skel-fmv-scalar-fields.html": {
+   "number": "4.5",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-fmv-directional-derivatives.pdf",
+   "title": "Directional Derivatives and Gradient Vectors"
+  },
+  "subsec-skel-fmv-why-second-derivative-test.html": {
+   "number": "4.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-extreme-values.pdf",
+   "title": "Extreme Values and Saddle Points"
+  },
+  "subsec-skel-fsv-functions-two-variables.html": {
+   "number": "4.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-fmv-functions.pdf",
+   "title": "Functions of Several Variables"
+  },
+  "subsec-skel-fsv-level-curves.html": {
+   "number": "4.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-fmv-functions.pdf",
+   "title": "Functions of Several Variables"
+  },
+  "subsec-skel-fsv-level-surfaces.html": {
+   "number": "4.1",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-fmv-functions.pdf",
+   "title": "Functions of Several Variables"
+  },
+  "subsec-skel-gradient-summary.html": {
+   "number": "4.5",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-fmv-directional-derivatives.pdf",
+   "title": "Directional Derivatives and Gradient Vectors"
+  },
+  "subsec-skel-gradient-vector.html": {
+   "number": "4.5",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-fmv-directional-derivatives.pdf",
+   "title": "Directional Derivatives and Gradient Vectors"
+  },
+  "subsec-skel-hyp-catenary.html": {
+   "number": "1.5",
+   "pages": 4,
+   "pdf": "section-pdfs/sec-skel-hyp-real-life.pdf",
+   "title": "Hyperbolic Functions in Real Life"
+  },
+  "subsec-skel-hyp-celestial.html": {
+   "number": "1.5",
+   "pages": 4,
+   "pdf": "section-pdfs/sec-skel-hyp-real-life.pdf",
+   "title": "Hyperbolic Functions in Real Life"
+  },
+  "subsec-skel-hyp-gateway-arch.html": {
+   "number": "1.5",
+   "pages": 4,
+   "pdf": "section-pdfs/sec-skel-hyp-real-life.pdf",
+   "title": "Hyperbolic Functions in Real Life"
+  },
+  "subsec-skel-hyperbola.html": {
+   "number": "3.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-geom-conics.pdf",
+   "title": "Conic Sections"
+  },
+  "subsec-skel-hyperbolic-paraboloid.html": {
+   "number": "3.8",
+   "pages": 19,
+   "pdf": "section-pdfs/sec-skel-geom-quadric-surfaces.pdf",
+   "title": "Quadric Surfaces and Cylinders"
+  },
+  "subsec-skel-hyperboloids.html": {
+   "number": "3.8",
+   "pages": 19,
+   "pdf": "section-pdfs/sec-skel-geom-quadric-surfaces.pdf",
+   "title": "Quadric Surfaces and Cylinders"
+  },
+  "subsec-skel-intersection-collision.html": {
+   "number": "3.5",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-parametrization.pdf",
+   "title": "Parametrization of Plane Curves"
+  },
+  "subsec-skel-lagrange-examples.html": {
+   "number": "4.8",
+   "pages": 28,
+   "pdf": "section-pdfs/sec-skel-fmv-lagrange.pdf",
+   "title": "Lagrange Multipliers"
+  },
+  "subsec-skel-lagrange-functions-n-variables.html": {
+   "number": "4.8",
+   "pages": 28,
+   "pdf": "section-pdfs/sec-skel-fmv-lagrange.pdf",
+   "title": "Lagrange Multipliers"
+  },
+  "subsec-skel-lagrange-method.html": {
+   "number": "4.8",
+   "pages": 28,
+   "pdf": "section-pdfs/sec-skel-fmv-lagrange.pdf",
+   "title": "Lagrange Multipliers"
+  },
+  "subsec-skel-lagrange-three-variables.html": {
+   "number": "4.8",
+   "pages": 28,
+   "pdf": "section-pdfs/sec-skel-fmv-lagrange.pdf",
+   "title": "Lagrange Multipliers"
+  },
+  "subsec-skel-lim-continuity.html": {
+   "number": "4.2",
+   "pages": 12,
+   "pdf": "section-pdfs/sec-skel-fmv-limits.pdf",
+   "title": "Limits and Continuity in Higher Dimensions"
+  },
+  "subsec-skel-lim-two-variable.html": {
+   "number": "4.2",
+   "pages": 12,
+   "pdf": "section-pdfs/sec-skel-fmv-limits.pdf",
+   "title": "Limits and Continuity in Higher Dimensions"
+  },
+  "subsec-skel-lines-distance.html": {
+   "number": "3.6",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-lines-planes.pdf",
+   "title": "Lines and Planes in Space"
+  },
+  "subsec-skel-lines-parametric.html": {
+   "number": "3.6",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-lines-planes.pdf",
+   "title": "Lines and Planes in Space"
+  },
+  "subsec-skel-lines-vector-eq.html": {
+   "number": "3.6",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-lines-planes.pdf",
+   "title": "Lines and Planes in Space"
+  },
+  "subsec-skel-local-extrema.html": {
+   "number": "4.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-extreme-values.pdf",
+   "title": "Extreme Values and Saddle Points"
+  },
+  "subsec-skel-parabola.html": {
+   "number": "3.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-geom-conics.pdf",
+   "title": "Conic Sections"
+  },
+  "subsec-skel-parametric-equations.html": {
+   "number": "3.5",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-parametrization.pdf",
+   "title": "Parametrization of Plane Curves"
+  },
+  "subsec-skel-parametrizing-examples.html": {
+   "number": "3.5",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-parametrization.pdf",
+   "title": "Parametrization of Plane Curves"
+  },
+  "subsec-skel-pd-definition.html": {
+   "number": "4.3",
+   "pages": 12,
+   "pdf": "section-pdfs/sec-skel-fmv-partial-derivatives.pdf",
+   "title": "Partial Derivatives"
+  },
+  "subsec-skel-pd-examples.html": {
+   "number": "4.3",
+   "pages": 12,
+   "pdf": "section-pdfs/sec-skel-fmv-partial-derivatives.pdf",
+   "title": "Partial Derivatives"
+  },
+  "subsec-skel-pd-second-derivatives.html": {
+   "number": "4.3",
+   "pages": 12,
+   "pdf": "section-pdfs/sec-skel-fmv-partial-derivatives.pdf",
+   "title": "Partial Derivatives"
+  },
+  "subsec-skel-planes-distance.html": {
+   "number": "3.6",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-lines-planes.pdf",
+   "title": "Lines and Planes in Space"
+  },
+  "subsec-skel-planes-equation.html": {
+   "number": "3.6",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-lines-planes.pdf",
+   "title": "Lines and Planes in Space"
+  },
+  "subsec-skel-planes-intersection.html": {
+   "number": "3.6",
+   "pages": 9,
+   "pdf": "section-pdfs/sec-skel-geom-lines-planes.pdf",
+   "title": "Lines and Planes in Space"
+  },
+  "subsec-skel-projectile-motion.html": {
+   "number": "3.5",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-parametrization.pdf",
+   "title": "Parametrization of Plane Curves"
+  },
+  "subsec-skel-projection.html": {
+   "number": "3.3",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-dot-product.pdf",
+   "title": "The Dot Product"
+  },
+  "subsec-skel-quadric-applications.html": {
+   "number": "3.8",
+   "pages": 19,
+   "pdf": "section-pdfs/sec-skel-geom-quadric-surfaces.pdf",
+   "title": "Quadric Surfaces and Cylinders"
+  },
+  "subsec-skel-quadric-summary.html": {
+   "number": "3.8",
+   "pages": 19,
+   "pdf": "section-pdfs/sec-skel-geom-quadric-surfaces.pdf",
+   "title": "Quadric Surfaces and Cylinders"
+  },
+  "subsec-skel-saddle-example.html": {
+   "number": "4.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-extreme-values.pdf",
+   "title": "Extreme Values and Saddle Points"
+  },
+  "subsec-skel-second-derivative-test.html": {
+   "number": "4.7",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-extreme-values.pdf",
+   "title": "Extreme Values and Saddle Points"
+  },
+  "subsec-skel-series-combining.html": {
+   "number": "2.1",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-series-infinite.pdf",
+   "title": "Infinite Series"
+  },
+  "subsec-skel-series-definitions.html": {
+   "number": "2.1",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-series-infinite.pdf",
+   "title": "Infinite Series"
+  },
+  "subsec-skel-series-geometric.html": {
+   "number": "2.1",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-series-infinite.pdf",
+   "title": "Infinite Series"
+  },
+  "subsec-skel-series-nth-term.html": {
+   "number": "2.1",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-series-infinite.pdf",
+   "title": "Infinite Series"
+  },
+  "subsec-skel-series-partial-sums.html": {
+   "number": "2.1",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-series-infinite.pdf",
+   "title": "Infinite Series"
+  },
+  "subsec-skel-taylor-applications.html": {
+   "number": "2.3",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-series-taylor-convergence.pdf",
+   "title": "Taylor Series and its convergence"
+  },
+  "subsec-skel-taylor-convergence.html": {
+   "number": "2.3",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-series-taylor-convergence.pdf",
+   "title": "Taylor Series and its convergence"
+  },
+  "subsec-skel-taylor-definitions.html": {
+   "number": "2.2",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-series-taylor.pdf",
+   "title": "Taylor and Maclaurin Series"
+  },
+  "subsec-skel-taylor-error.html": {
+   "number": "2.3",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-series-taylor-convergence.pdf",
+   "title": "Taylor Series and its convergence"
+  },
+  "subsec-skel-taylor-formula.html": {
+   "number": "2.3",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-series-taylor-convergence.pdf",
+   "title": "Taylor Series and its convergence"
+  },
+  "subsec-skel-taylor-more-examples.html": {
+   "number": "2.2",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-series-taylor.pdf",
+   "title": "Taylor and Maclaurin Series"
+  },
+  "subsec-skel-taylor-proof.html": {
+   "number": "2.3",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-series-taylor-convergence.pdf",
+   "title": "Taylor Series and its convergence"
+  },
+  "subsec-skel-torque.html": {
+   "number": "3.4",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-geom-cross-product.pdf",
+   "title": "The Cross Product"
+  },
+  "subsec-skel-tp-change.html": {
+   "number": "4.6",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-tangent-planes.pdf",
+   "title": "Tangent Planes and Differentials"
+  },
+  "subsec-skel-tp-equation.html": {
+   "number": "4.6",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-tangent-planes.pdf",
+   "title": "Tangent Planes and Differentials"
+  },
+  "subsec-skel-tp-example-paraboloid.html": {
+   "number": "4.6",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-tangent-planes.pdf",
+   "title": "Tangent Planes and Differentials"
+  },
+  "subsec-skel-tp-linearization.html": {
+   "number": "4.6",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-tangent-planes.pdf",
+   "title": "Tangent Planes and Differentials"
+  },
+  "subsec-skel-tp-video-summary.html": {
+   "number": "4.6",
+   "pages": 18,
+   "pdf": "section-pdfs/sec-skel-fmv-tangent-planes.pdf",
+   "title": "Tangent Planes and Differentials"
+  },
+  "subsec-skel-true-false.html": {
+   "number": "3.4",
+   "pages": 20,
+   "pdf": "section-pdfs/sec-skel-geom-cross-product.pdf",
+   "title": "The Cross Product"
+  },
+  "subsec-skel-vec-algebra.html": {
+   "number": "3.2",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-geom-vectors.pdf",
+   "title": "Vectors"
+  },
+  "subsec-skel-vec-definitions.html": {
+   "number": "3.2",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-geom-vectors.pdf",
+   "title": "Vectors"
+  },
+  "subsec-skel-vec-unit.html": {
+   "number": "3.2",
+   "pages": 8,
+   "pdf": "section-pdfs/sec-skel-geom-vectors.pdf",
+   "title": "Vectors"
+  },
+  "subsec-skel-work.html": {
+   "number": "3.3",
+   "pages": 16,
+   "pdf": "section-pdfs/sec-skel-geom-dot-product.pdf",
+   "title": "The Dot Product"
+  }
+ }
+}
